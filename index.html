@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MetalBot</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- HOME -->
+<div id="home-screen">
+
+    <div class="home-header">
+
+        <h1>METALÚRGICA TECH</h1>
+
+        <p>Assistente virtual inteligente</p>
+
+    </div>
+
+    <div class="home-content">
+
+        <div class="robot">
+            🤖
+        </div>
+
+        <h2>MetalBot</h2>
+
+        <p>
+            Olá! Sou o assistente virtual da Metalúrgica Tech.
+            Posso ajudar você com:
+        </p>
+
+        <div class="features">
+
+    <button class="feature" onclick="openFeature('orcamento')">
+        💰 Orçamentos
+    </button>
+
+    <button class="feature" onclick="openFeature('serviços')">
+        ⚙️ Serviços
+    </button>
+
+    <button class="feature" onclick="openFeature('materiais')">
+        🔩 Materiais
+    </button>
+
+    <button class="feature" onclick="openFeature('contato')">
+        📞 Contato
+    </button>
+
+</div>
+
+    </div>
+
+    <button class="btn-start" onclick="entrarChat()">
+        INICIAR CHAT
+    </button>
+
+</div>
+
+<!-- CHAT -->
+<div id="chat-container">
+
+    <!-- HEADER -->
+    <div id="chat-header">
+
+        <div class="brand">
+
+            <div class="logo">
+                MT
+            </div>
+
+            <div>
+
+                <div class="brand-title">
+                    MetalBot
+                </div>
+
+                <div class="brand-sub">
+                    Atendimento online
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="header-right">
+
+            <div class="status"></div>
+
+            <div id="clock"></div>
+
+            <button id="back-btn" onclick="voltarHome()">
+                ⬅
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- CHAT -->
+    <div id="chat-window">
+
+        <div class="msg bot">
+            👋 Olá! Sou o <strong>MetalBot</strong>.<br><br>
+
+            Posso ajudar você com:<br><br>
+
+            • orçamento<br>
+            • corte laser<br>
+            • solda MIG/TIG<br>
+            • materiais<br>
+            • usinagem<br>
+            • prazos<br>
+            • contato
+        </div>
+
+    </div>
+
+    <!-- CHIPS -->
+    <div id="suggestions">
+
+        <button class="chip" onclick="quickSend('Orçamento')">
+            💰 Orçamento
+        </button>
+
+        <button class="chip" onclick="quickSend('Prazo')">
+            📅 Prazo
+        </button>
+
+        <button class="chip" onclick="quickSend('Materiais')">
+            🔩 Materiais
+        </button>
+
+        <button class="chip" onclick="quickSend('Contato')">
+            📞 Contato
+        </button>
+
+        <button class="chip" onclick="quickSend('Solda')">
+            🔥 Solda
+        </button>
+
+    </div>
+
+    <!-- INPUT -->
+    <div id="input-area">
+
+        <input
+            type="text"
+            id="user-input"
+            placeholder="Digite sua pergunta..."
+            autocomplete="off"
+        >
+
+        <button id="send-btn">
+            ➤
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
